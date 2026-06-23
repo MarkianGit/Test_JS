@@ -37,3 +37,6 @@ h1{
     border-radius: 4px;
     font-weight: bold;
 }
+.details-btn:hover{
+    background: #218838;
+}
