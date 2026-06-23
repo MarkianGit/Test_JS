@@ -11,6 +11,8 @@ h1{
 .users-container{
     display: flex;
     flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
     justify-content: center;
 }
 .users-block{
@@ -23,6 +25,7 @@ h1{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    box-sizing: border-box;
 }
 .users-info{
     margin-bottom: 15px;
