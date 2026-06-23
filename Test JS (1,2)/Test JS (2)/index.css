@@ -1,0 +1,39 @@
+body{
+    font-family: Arial,  sans-serif;
+    background: #6a95be;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+.users-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.users-block{
+    background: white;
+    border: 8px;
+    padding: 20px;
+    width: calc(50% - 20px);
+    min-width: 280px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.users-info{
+    margin-bottom: 15px;
+}
+.details-btn {
+    display: block;
+    text-align: center;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
